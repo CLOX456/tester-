@@ -7,4 +7,4 @@ const EsquemaAlumno = new schema({
 }) //Esqueleto o campos de una tabla 
 
 
-const TablaAlumno = model("Tabla de alumnos reprobados", EsquemaAlumnos)//Creacion de tabla en BD
+const TablAlumno = model("Tabla de alumnos reprobados", EsquemaAlumnos)//Creacion de tabla en BD
