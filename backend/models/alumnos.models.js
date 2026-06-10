@@ -1,10 +1,9 @@
-import { schema, Model} from mongoose
+import { Schema, model } from 'mongoose';// le faltaban '' al mongoose 
 
-const EsquemaAlumno = new schema({
-    Nombre: string,
-    calificacion:  number,
-    Materia: string
-}) //Esqueleto o campos de una tabla 
+const EsqueletoTablaAlumnos  = new Schema({
+    nombre: String, //el string era en mayuscula 
+     edad: Number,//number era en mayuscula 
+}) 
 
 
-const TablAlumno = model("Tabla de alumnos reprobados", EsquemaAlumnos)//Creacion de tabla en BD
+ export const TablaAlumnos  = new model("Tabla de alumnos reprobados", EsqueletoTablaAlumnos)// le faltaba el export y el new model
